@@ -1,4 +1,4 @@
-# Deteksi Objek: "MARKER", "PENCIL", "WHITEBOARD ERASER"
+# Deteksi Objek: "ic", "led", "transistor"
 
 Aplikasi inference Streamlit untuk membandingkan dua model:
 - **Model A**: YOLO (Ultralytics)
